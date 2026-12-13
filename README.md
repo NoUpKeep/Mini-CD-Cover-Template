@@ -15,6 +15,11 @@ Whether you are recreating classic Mini CD packaging, producing media for a pers
 - Easy to customise with your own artwork and branding
 - Ideal for software, music, promotional media, and retro computing projects
 
+## Included Files
+
+- **Mini-CD-Cover-Template.pdf** - Ready-to-print version for immediate use.
+- **Mini-CD-Cover-Template.odg** - Editable LibreOffice Draw source file for customisation and further development.
+
 ## Usage
 
 1. Open the template in your preferred graphics or publishing software.
